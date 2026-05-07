@@ -1,0 +1,7 @@
+<suite name="OrangeHRM Suite">
+  <test name="Smoke Tests">
+    <classes>
+      <class name="tests.LoginTest"/>
+    </classes>
+  </test>
+</suite>
